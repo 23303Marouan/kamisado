@@ -1,0 +1,2 @@
+# kamisado
+jeu de societet
